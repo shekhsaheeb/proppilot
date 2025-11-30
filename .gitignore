@@ -1,0 +1,26 @@
+echo "# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+media/
+.env
+.env.local
+.env.production
+db.sqlite3
+
+# Virtual environment
+myenv/
+django_env/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db" > .gitignore
